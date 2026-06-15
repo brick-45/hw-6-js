@@ -2,9 +2,23 @@
 
 var counter = 0;
 
-while (counter < 10) {
+while (counter < 11) {
     console.log(counter);
     counter += 1;
 }
 
 // Вивести в консоль всі парні числа від 2 до 20 за допомогою циклу for. Якщо число парне, пропустити його за допомогою continue.
+
+for (let i = 2; i <= 20; i++) {
+    if (i % 2 !== 0) {
+        continue;
+    }
+    console.log(i);
+}
+// потрібні пояснення (((
+
+// Вивести в консоль таблицю множення числа 7 за допомогою циклу for.
+
+for(let i = 1; i <= 10; i++) {
+    console.log(`7 x ${i} = ${7 * i}`)
+}
